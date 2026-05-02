@@ -1,14 +1,14 @@
 let  email = "apple.pie@example.com";
 function maskEmail(email) {
-  const atIndex = email.indexOf("@");
+  let atIndex = email.indexOf("@");
 
   
-  const username = email.slice(0, atIndex); 
-  const domain = email.slice(atIndex); 
+  let username = email.slice(0, atIndex); 
+  let domain = email.slice(atIndex); 
 
-  const firstChar = username[0];
-  const lastChar = username[username.length - 1];
-  const mask = "*".repeat(username.length - 2);
+  let firstChar = username[0];
+  let lastChar = username[username.length - 1];
+  let mask = "*".repeat(username.length - 2);
 
   return firstChar + mask + lastChar + domain;
 }
